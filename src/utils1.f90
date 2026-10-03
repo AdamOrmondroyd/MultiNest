@@ -317,7 +317,7 @@ contains
     double precision eff !enlargement volume factor
     double precision vol !ellipsoid volume
     !work variables
-    integer i,j
+    integer i
     
     !calculate the mean
     do i=1,ndim

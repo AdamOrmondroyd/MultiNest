@@ -41,7 +41,7 @@ implicit none
       
       	!seed for MultiNest, -ve means take it from sys clock
 	integer nest_rseed 
-	parameter(nest_rseed=-1)
+	parameter(nest_rseed=1234)
       
       	!evidence tolerance factor
       	double precision nest_tol 
@@ -74,7 +74,7 @@ implicit none
       
       	!whether to resume from a previous run
       	logical nest_resume
-      	parameter(nest_resume=.true.)
+      	parameter(nest_resume=.false.)
       
       	!whether to write output files
       	logical nest_outfile

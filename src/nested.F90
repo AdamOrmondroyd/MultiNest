@@ -263,7 +263,6 @@ contains
 	double precision ltmp(totPar+2)
 	character(len=1000) fmt
 	integer np,i,j,k,ios
-	logical flag
 
 	
 	INTERFACE
@@ -3504,7 +3503,7 @@ contains
 	integer fnode(node2)		!array with parent nodes
 	
 	!work variables
-	integer i, n2
+	integer n2
 	
 	isAncestor = .false.
 	if( node1 > node2 ) return
