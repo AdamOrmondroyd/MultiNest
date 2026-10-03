@@ -120,7 +120,7 @@ module xmeans_clstr
       if(.not.flag) then
       	!calculate the means of the two clusters & their difference
       	delMean=meank(1,1:n_dim)-meank(2,1:n_dim)
-            flag=AndersonDarling(npt,pt,delMean,alpha)
+            flag=AndersonDarling(npt,pt,delMean)
 	end if
       
       if(.not.flag) then
@@ -147,7 +147,7 @@ module xmeans_clstr
 !----------------------------------------------------------------------
 
   !Anderson Darling test for normal distribution
-  logical function AndersonDarling(npt,pt,delMean,alpha)
+  logical function AndersonDarling(npt,pt,delMean)
 	implicit none
       integer npt !no. of points
       double precision pt(n_dim,npt) !points
